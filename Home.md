@@ -9,7 +9,7 @@ We have already 5 million words complete and freely available on the world wide 
 
 All funds raised will go to computational costs using the [Transkribus handwriting recognition platform](https://www.transkribus.org/), and will use high quality models we have already built and used successfully.
 
-We will take the output from these Transkribus models and further clean and perfect them using volunteers supported by a tailored GPT-4o model we have developed to assist us with cleaning up HTR output.
+We will take the output from these Transkribus models and further clean and perfect them using volunteers supported by a [tailored GPT-4o model](https://chatgpt.com/g/g-5RyFZvdjH-aurelius-htr) we have developed to assist us with cleaning up HTR output.
 
 You can see examples of these records (both images and transcriptions) on our [MarineLives wiki](http://www.marinelives.org/wiki/HCA_13/71_f.1r_Annotate) and the full set of text records currently available and searchable on our [GitHub site](https://github.com/Addaci/HCA/tree/main).
 If you feel this is a cause worthy of encouragement a small donation would be highly appreciated.
