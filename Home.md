@@ -16,4 +16,5 @@ You can see examples of these records (both images and transcriptions) on our [M
 If you feel this is a cause worthy of encouragement a small donation would be highly appreciated.
 
 You can donate by clicking on this [link to our GoFundMe page](https://www.gofundme.com/f/help-marinelives-write-history).
-Output
+
+https://media.licdn.com/dms/image/v2/D4E12AQFtcpjp4-kExw/article-inline_image-shrink_1500_2232/article-inline_image-shrink_1500_2232/0/1723553222919?e=1729123200&v=beta&t=WOasBabmzjrlvziP7AvTDcMOxAbOAY-MX763TWC006Q
