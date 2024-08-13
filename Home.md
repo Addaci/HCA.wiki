@@ -1,7 +1,8 @@
 Welcome to the HCA wiki!
-Help MarineLives write history
 
 August 13, 2024
+Help MarineLives write history
+
 MarineLives is a volunteer-led collaboration for the transcription and enrichment of English High Court of Admiralty records from the C17th and C17th. The records provide an immensely rich and underutilised source of social, material and economic history in a remarkably interconnected Early Modern World.
 We have already 5 million words complete and freely available on the world wide web, the product of working with over 250 volunteers in the last twelve years. We are seeking to raise £20,000 to complete the remaining 25 million words by end 2025. 50,000 manucript pages in total. This latest project will vastly scale-up and accelerate our past efforts. 
 
