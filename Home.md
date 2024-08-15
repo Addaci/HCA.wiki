@@ -21,7 +21,7 @@ If you feel this is a cause worthy of encouragement a small donation would be hi
 
 We currently have 27 volume of HCA 13/ data available on our GitHub site for review and to download. Several volumes are complete, but most are still ar a very early stage
 
-You can estimate the degree of completeness of each volume by looking at their current datasize:
+You can estimate the degree of completeness of each volume by looking at their current file size, measured in KB:
 
 HCA_13_31 = 15 KB
 
